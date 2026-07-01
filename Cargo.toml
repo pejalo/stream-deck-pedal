@@ -1,0 +1,14 @@
+[package]
+name = "stream-deck-pedal"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+# Static linking avoids needing to install hidapi via Homebrew
+hidapi = "2.6"
+core-graphics = "0.24"
+core-foundation = "0.10.1"
+tao = "0.24"
+tray-icon = "0.14"
+image = "0.25"
+cocoa = "0.25"
